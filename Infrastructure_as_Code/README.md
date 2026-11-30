@@ -9,7 +9,6 @@ This folder contains code samples and automation scripts for FSx for NetApp ONTA
 * [CloudFormation](CloudFormation)
     * [Deploy-fsx-ontap](CloudFormation/deploy-fsx-ontap)
     * [Export FSx for ONTAP Configuration to CloudFormation](CloudFormation/Export-FSxN-CloudFormation)
-    * [NetApp-FSxN-Custom-Resources-Samples](CloudFormation/NetApp-FSxN-Custom-Resources-Samples)
 * [Terraform](Terraform)
     * [Deployment of FSx ONTAP with VPN for File Share Access](Terraform/deploy-fsx-ontap-fileshare-access)
     * [Deployment of SQL Server on EC2 with FSx ONTAP](Terraform/deploy-fsx-ontap-sqlserver)
