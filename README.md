@@ -26,7 +26,6 @@ Provision, configure, and replicate FSx ONTAP resources using industry-standard 
 * **[CloudFormation](/Infrastructure_as_Code/CloudFormation)**
     * [Deploy-fsx-ontap](/Infrastructure_as_Code/CloudFormation/deploy-fsx-ontap) - Deploy FSx ONTAP with a single CloudFormation template.
     * [Export FSx for ONTAP Configuration to CloudFormation](/Infrastructure_as_Code/CloudFormation/Export-FSxN-CloudFormation) - Export FSx ONTAP configuration to CloudFormation templates for redeployment.
-    * [NetApp-FSxN-Custom-Resources-Samples](/Infrastructure_as_Code/CloudFormation/NetApp-FSxN-Custom-Resources-Samples) - Examples on how to use the NetApp FSxN Custom Resources for CloudFormation.
 * **[Terraform](/Infrastructure_as_Code/Terraform)**
     * [Deployment of FSx ONTAP with VPN for File Share Access](/Infrastructure_as_Code/Terraform/deploy-fsx-ontap-fileshare-access) - Deploy FSx ONTAP with VPN for file share access.
     * [Deployment of SQL Server on EC2 with FSx ONTAP](/Infrastructure_as_Code/Terraform/deploy-fsx-ontap-sqlserver) - Deploy SQL Server on EC2 with FSx ONTAP storage.
